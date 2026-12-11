@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- type="hidden" : 화면에서 안보이게 숨겨서 서버로 보낼때 -->
+    <input type="hidden" name="id" value="123445">
+
+    <!-- type="number" : 위아래 화살표 버튼이 생김 -->
+    <input type="number" value="1" min="0" max="5">
+
+    <!-- type="image" : 그림을 삽입하는 태그 img와 동일 
+        상대경로 : 현재 내 파일로 부터 상대적인 경로..
+        절대경로 : D: ~ 
+    -->
+    <div>
+        <input style="width: 200px;" type="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlSSweKCceCbF-9zvGjl9enQ_EF56uck-pjxeyQVRCXg&s=10" alt="대체텍스트">
+        <p>절대경로</p>
+    </div>
+    <div>
+        <input style="width: 200px;" type="image" src="../image/ch.jpg" alt="">
+        <p>상대경로</p>
+    </div>
+
+    <!-- type="range" : 범위값 -->
+    <input type="range" name="" id="" min="0" max="10">
+</body>
+</html>
