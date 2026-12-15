@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+        .p-box : 500 * 500
+        .box * 3개를 3등분해서 넣기
+    -->
+    <style>
+        .p-box {width: 500px; height: 500px; border:2px solid #000;}
+        .p-box:after {content:''; display: block; clear: both;}
+        .p-box .box {width: calc(33.333% - 20px); margin-left: 30px; float: left; height: 500px;}
+        .p-box .box1 {margin-left: 0; background: aqua;}
+        .p-box .box2 {background: gray;}
+        .p-box .box3 {background: rgb(138, 12, 235);}
+    </style>
+</head>
+<body>
+    <div class="p-box">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+    </div>
+</body>
+</html>

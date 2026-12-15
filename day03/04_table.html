@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {font-size: 20px; border-spacing: 0; text-align: center; border-collapse: collapse; width: 100%;}
+        table caption {font-size: 30px; font-weight: 700; margin-bottom: 10px;}
+        table tr {border-bottom:2px dotted #000;}    
+        table th,
+        table td {padding: 10px;}
+        table td:last-child {text-align: right;}
+        table thead tr {background: pink; border-top:2px solid #000; border-bottom:2px solid #000;}
+        table tbody tr:hover {background: #ddd;}
+        table tbody tr:nth-child(even) {background: #fff0fb;}
+        table tfoot tr {background: pink; border-bottom:2px solid #000;}
+    </style>
+</head>
+<body>
+    <table>
+        <caption>성적표</caption>
+        <thead>
+            <tr>
+                <th>번호</th>
+                <th>이름</th>
+                <th>성적</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>김철수</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>이영희</td>
+                <td>88</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>박민수</td>
+                <td>75</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>최지우</td>
+                <td>92</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>정하늘</td>
+                <td>81</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="2">합계</th>
+                <td>432</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

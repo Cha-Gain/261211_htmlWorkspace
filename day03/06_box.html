@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>box</title>
+    <!-- 
+        box-sizing : box의 크기를 지정하는 속성 
+        width : 컨텐츠의 가로 길이
+        box-sizing 에 따라 width의 길이가 컨텐츠의 가로 길이가 될 수 도 있고,
+        박스 전체의 가로길이가 될 수도 있음.
+        border-box : width = 컨텐츠의 가로 + padding + border 
+        content-box : width = 컨텐츠의 가로(기본)
+        width = 100px / padding = 5px / border = 1px
+        border-box : width:88px + 5 + 5 + 1 + 1 => 100px
+        content-box : width:100px + 5 + 5 + 1 + 1 => 112px
+
+        padding : border 안쪽의 여백
+        margin : border 바깥쪽 여백
+
+        -->
+    <style>
+        .box {margin:0 0 50px; width: 100px; height: 100px; border:1px solid #000; padding: 5px;}
+        .box1 {box-sizing: border-box; background: aqua;}
+        .box2 {box-sizing: content-box; background: pink;}
+    </style>
+</head>
+<body>
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+</body>
+</html>
