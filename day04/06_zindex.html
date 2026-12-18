@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>z-index</title>
+    <!-- 
+        z-index : 순서를 결정하는 요소 
+        - 요소가 겹쳐있을 때 누구를 위로 보낼지 결정하는 속성
+        - 기본속성 나중에 정의된 요소가 위로 올라옴
+        - 정수 값으로 설정 (수의 값은 상관없음. 무조건 숫자가 높을 수록 앞으로 옴)
+    -->
+        <style>
+            .box {border:1px solid #000; width: 100px; height: 100px; position: absolute;}
+            .box1 {background: pink; z-index: 2;}
+            .box2 {background: aqua; left:30px; top:30px; z-index: 1;}
+            .box3 {background: rgb(25, 0, 255); left:50px; top:50px; z-index: 99;}
+        </style>
+</head>
+<body>
+    <div class="box box1"></div>
+    <div class="box box2"></div>  
+    <div class="box box3"></div>  
+</body>
+</html>

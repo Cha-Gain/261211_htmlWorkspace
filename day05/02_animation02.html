@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes move {
+            0%,50%,100% {transform: translateY(0);}
+            25% {transform: translateY(-20px);}
+            75% {transform: translateY(-40px);}
+        }
+        @keyframes moveFish {
+            0%,100% {transform:translateX(0);}
+            50% {transform: translateY(-10px);}
+        }
+
+        * {padding: 0; margin:0;}
+
+        .box {display: flex; position: absolute; left:0; bottom:0;}
+        .box p {animation: move 1s infinite; font-size: 20px;}
+
+        .fish {height: 100px; padding: 50px; color: rgb(61, 61, 255);}
+        span {font-weight: 800; font-size: 20px; display:inline-block; animation: moveFish 1.6s ease-in-out infinite;}
+        span.s2 {animation-delay: .1s;}
+        span.s3 {animation-delay: .2s;}
+        span.s4 {animation-delay: .3s;}
+        span.s5 {animation-delay: .4s;}
+        span.s6 {animation-delay: .5s;}
+        span.s7 {animation-delay: .6s;}
+    </style>
+</head>
+
+
+<body>
+    <div class="box">
+        <p>hihihi</p>
+    </div>
+
+    <div class="fish">
+        <span>&lt;</span>
+        <span class="s2">o</span>
+        <span class="s3">(</span>
+        <span class="s4">(</span>
+        <span class="s5">(</span>
+        <span class="s6">&gt;</span>
+        <span class="s7">&lt;</span>
+    </div>
+</body>
+</html>

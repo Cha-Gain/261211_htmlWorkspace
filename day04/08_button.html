@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>search</title>
+    <style>
+        .search {max-width:770px; margin:0 auto;}
+        .search .inner {transition: .2s; padding: 0 12px 0 30px; display: flex; align-items: center; border-radius:60px; border:1px solid #03C75A; display: flex;}
+        .search .inner:hover {box-shadow: 0 5px 5px rgba(0,0,0,.1);}
+
+        .search .n-ico svg {width: 24px; height: 24px;}
+        .search .n-ico svg path{fill:#03C75A;}
+
+        .search input[type=text] {font-size: 18px; padding: 0 20px; outline:none; flex:1; border:0; height: 58px;}
+        .search input[type=text]::placeholder {color: #888;}
+
+        .search .key-ico {display: flex; align-items: center; gap:0 10px;}
+        .search .key-ico i {background-image: url(https://pm.pstatic.net/resources/asset/sp_main.6256c747.png); background-size: 469px 484px; background-position: 0px -330px; background-repeat: no-repeat; width: 24px; height: 24px;}
+        .search .key-ico .arrow {border-top:8px solid #a3a3a3; border-left:6px solid transparent; border-right:6px solid transparent; width: 0; height: 0;}
+
+        .search button {cursor: pointer; margin-left: 20px; border:0; background: transparent; width: 36px; height: 36px;}
+        .search button svg {width: 100%; height: 100%;}
+        .search button svg path {fill:#03C75A;}
+
+        @property --gradient-angle {
+        syntax: "<angle>";
+        initial-value: 0turn;
+        inherits: false;
+        }
+        @keyframes gradient-angle {
+        to {
+            --gradient-angle: 1turn;
+        }}
+        .search .ai {margin-left: 20px; display: flex; align-items: center; position: relative; width: 71px; height: 40px;  cursor: pointer; border:0;
+            background-color: #dbfbff; border-radius:60px;
+        }
+        .search .ai:before {opacity: 1; transition:.6s .3s; content:''; position: absolute; left:0; top:0; right:0; bottom:0; overflow:hidden; border-radius:60px;  
+        animation: 2s gradient-angle infinite linear;
+        border: 2px solid transparent;
+        background-image: linear-gradient(#dbfbff, #a0efff),
+            conic-gradient(
+            from var(--gradient-angle),
+            #0a5cff 0%,
+            #3f9ae4 37%,
+            #76a6ff 30%,
+            #5b92ff 33%,
+            #4744ff 40%,
+            #7270ff 50%,
+            #f3fbff 77%,
+            #a2e0fb 80%,
+            #057be2 83%,
+            #0055b6 90%
+            );
+            background-clip: padding-box, border-box;
+            background-origin: padding-box, border-box;
+        }
+        .search .ai:hover:before {opacity: 1;}
+        .search .ai > div {transition:.4s; position: absolute; left:0; top:0; width: 100%; height: 100%; background-repeat: no-repeat; background-position: 50% 50%; background-size: cover;}
+        .search .ai .logo-1 {opacity: 1; background-image: url(https://s.pstatic.net/static/www/mobile/edit/aitab/@img_ai_tab_light.png);}
+        .search .ai .logo-2 {opacity: 0; background-image: url(https://s.pstatic.net/static/www/mobile/edit/aitab/@img_ai_tab_highlight.png);}
+        .search .ai:hover .logo-1 {opacity: 0;}
+        .search .ai:hover .logo-2 {opacity: 1;}
+    </style>
+</head>
+<body>
+    <div class="search">
+        <form action="">
+            <div class="inner">
+                <div class="n-ico">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.273 12.845 7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727v12.845z"></path></svg>
+                </div>
+                <input type="text" name="search" placeholder="검색어를 입력하세요">
+                <a href="#" class="key-ico">
+                    <i></i>
+                    <span class="arrow"></span>
+                </a>
+                <button type="submit">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                    <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                    </svg>
+                </button>
+                <a href="#" class="ai">
+                    <div class="logo-1"></div>
+                    <div class="logo-2"></div>
+                </a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

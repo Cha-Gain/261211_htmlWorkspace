@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+        animation : 규칙적인 움직임을 줄 때 사용
+        1. 애니메이션 등록 (@keyframes)
+            - 시간배율 0% ~ 100% => from ~ to 대체 가능
+            @keyframes 애니메이션 이름 {
+                시간배율{스타일;}
+                시간배율{스타일;}
+                시간배율{스타일;}
+            }
+        2. 애니메이션 적용
+        적용하려는 대상에게 애니메이션 등록
+        animation-name : 동작 애니메이션명
+        animation-duration : 동작시간
+        anmation-interation-count :동작횟수 => 숫자 or infinite(무한)
+     -->
+    <style>
+        @keyframes scaleFont {
+            0% {font-size: 20px;}
+            50% {font-size: 50px; color: red;}
+            100% {font-size: 20px; color: block;}
+        }
+
+        @keyframes move {
+            /* 0% {transform: translateX(0);}
+            100% {transform: translateX(100px);} */
+            0% {margin-left: 10px;}
+            50% {margin-left: 300px; border-radius:100%;}
+            100% {margin-left: 10px;}
+        }
+
+        .ani {height: 100px; font-size: 20px; animation: scaleFont 2s 3;}
+        /* .ani2 {animation-delay: .3s;}
+        .ani3 {animation-delay: .6s;} */
+
+        .box {animation: move 3s ease-in-out 3; width: 100px; height: 100px; background: pink;}
+        .box2 {animation-duration: 4s; animation-delay: .4s;}
+    </style>
+</head>
+<body>
+    <div class="ani ani1">animation</div>
+    <!-- <div class="ani ani2">animation</div>
+    <div class="ani ani3">animation</div> -->
+
+    <div class="box"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>baemin</title>
+    <style>
+        @font-face {
+            font-family: 'Dohyun';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_one@1.0/BMDOHYEON.woff') format('woff');
+            font-weight: normal;
+            font-display: swap;
+        }
+
+        @keyframes move {
+            0% {transform: translateX(1000px);}
+            100% {transform:translateX(-1000px);}
+        }
+
+        @keyframes fadeUp {
+            100% {transform:translateY(0); opacity: 1;}
+        }
+
+        @keyframes ani{
+            50% { transform: translateX(-70vw);}
+        }
+
+        @keyframes flip{
+            0% {}
+            100% {transform:rotateY(180deg);}
+        }
+
+        body {padding: 30px; font-family: 'Dohyun'; background: #0cefd3; text-align:center;}
+
+        h1 {animation:fadeUp ease-in 1s forwards; opacity: 0; transform:translateY(10px); margin-bottom: 40px; font-size:40px; line-height: 1.3em;}
+
+        h2 {animation:fadeUp ease-in 1s .4s forwards;  opacity: 0; transform:translateY(10px); margin-bottom: 60px; font-size:30px; line-height: 1.3em;}
+
+        .items {width: 100%; max-width:900px; display: grid; grid-template-columns: repeat(3, 1fr); gap:10px;  margin: 0 auto;}
+        .items .item {box-shadow: 0 0 5px rgba(0,0,0,.3); background: #fff; border-radius:10px; overflow: hidden;}
+        /* .cards .card:not(:last-child) {margin-bottom: 30px;} */
+        .items .img {overflow: hidden; position:relative; height: 200px;}
+        .items .img img {position:absolute; top:50%; left:0; transform:translateY(-50%); -ms-transform:translateY(-50%); -webkit-transform:translateY(-50%); width:100%; height:auto !important; max-width:100%; min-height:100%; object-fit:cover;}
+        .items .cnt {padding: 16px;}
+        .items .cnt .tit {font-weight: 500; font-size: 20px; line-height: 1.3em;}
+        .items .cnt .txt {font-size: 16px; font-weight: 300; line-height: 1.3em;}
+        .items .cnt .price {font-size: 16px; font-weight: 300; line-height: 1.3em;}
+        .items .cnt .btn {font-size: 14px; font-weight: 500; text-decoration: none;}
+
+       .scene {
+            animation:ani 5s both;
+            position: absolute; right:0; top:50%; 
+            width: 400px;
+            height: 300px;
+            perspective: 1000px; /* 3D 원근감 */
+        }
+
+        .card {
+            animation:flip .4s 2.5s forwards;
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transform-style: preserve-3d; /* 자식 요소 3D 공간 유지 */
+        transition: transform 0.6s ease;
+        }
+
+        .card img {width: 100%; height: 100%;}
+
+        .card-face {
+        position: absolute;
+        inset: 0;
+        backface-visibility: hidden; /* 뒤집혔을 때 숨김 */
+        display: grid;
+        place-items: center;
+        border-radius: 16px;
+        }
+
+        .card-front {color: #fff;}
+
+        .card-back {color: #fff; transform: rotateY(180deg)}
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <a href="#"></a>
+    </div>
+    <h1>배달의 민족</h1>
+    <h2>넌 배달할 때가 제일 멋있어</h2>
+    <div class="items">
+        <div class="item">
+            <div class="img"><img src="/image/food1.jpg" alt=""></div>
+            <div class="cnt">
+                <p class="tit">맛있는 초밥</p>
+                <p class="txt">주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                <p class="price"><del>25,000원</del> 15000원</p>
+                <a href="#" class="btn">바로결제</a>
+            </div>
+        </div>
+        <div class="item">
+            <div class="img"><img src="/image/food2.jpg" alt=""></div>
+            <div class="cnt">
+                <p class="tit">맛있는 초밥</p>
+                <p class="txt">주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                <p class="price"><del>25,000원</del> 15000원</p>
+                <a href="#" class="btn">바로결제</a>
+            </div>
+        </div>
+        <div class="item">
+            <div class="img"><img src="/image/food3.jpg" alt=""></div>
+            <div class="cnt">
+                <p class="tit">맛있는 초밥</p>
+                <p class="txt">주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                <p class="price"><del>25,000원</del> 15000원</p>
+                <a href="#" class="btn">바로결제</a>
+            </div>
+        </div>
+        <div class="item">
+            <div class="img"><img src="/image/food4.jpg" alt=""></div>
+            <div class="cnt">
+                <p class="tit">맛있는 초밥</p>
+                <p class="txt">주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                <p class="price"><del>25,000원</del> 15000원</p>
+                <a href="#" class="btn">바로결제</a>
+            </div>
+        </div>
+        <div class="item">
+            <div class="img"><img src="/image/food5.jpg" alt=""></div>
+            <div class="cnt">
+                <p class="tit">맛있는 초밥</p>
+                <p class="txt">주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                <p class="price"><del>25,000원</del> 15000원</p>
+                <a href="#" class="btn">바로결제</a>
+            </div>
+        </div>
+        <div class="item">
+            <div class="img"><img src="/image/food5.jpg" alt=""></div>
+            <div class="cnt">
+                <p class="tit">맛있는 초밥</p>
+                <p class="txt">주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                <p class="price"><del>25,000원</del> 15000원</p>
+                <a href="#" class="btn">바로결제</a>
+            </div>
+        </div>
+    </div>
+    <div class="scene">
+        <div class="card">
+            <div class="card-face card-front"><img src="/image/baemin.png" alt=""></div>
+            <div class="card-face card-back"><img src="/image/baemin.png" alt="" style="transform:scaleX(-1);"></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/reset.css">
+    <style>
+        /* .header {display: flex; align-items: center; padding: 0 30px; position: fixed; left: 0; top:0; width: 100%; height: 70px; background: #7d6a7e;}
+        .header .logo {font-size: 20px; font-weight: 700;}
+
+        .main-wrap {height:calc(100vh - 70px); margin-top: 70px; display: flex;}
+
+        .main-image {width: 50%; background: url(../image/bg1.jpg) no-repeat 50% 50% / cover;}
+        
+        .main-content {flex:1;}
+        .main-content .content {height: 50%; padding: 30px;}
+        .main-content .content .cate {color: #888; font-weight: 700;}
+        .main-content .content h2 {margin:30px 0 20px; color: #222; font-size: 18px; font-weight: 800;}
+        .main-content .content .text {color: #565555; font-size: 16px; font-weight: 500;}
+        .main-content .items {display: flex; height: 50%;}
+        .main-content .items .col {height: 100%; width: 50%;}
+        .main-content .items .item {background-size: cover; background-repeat: no-repeat; background-position: 50% 50%;}
+        .main-content .items .col1 .item {height: 100%;}
+        .main-content .items .col2 .item {height: 50%; display: flex; align-items: center; justify-content: center;}
+        .main-content .items .more {display: flex; align-items: center; text-align: center; height:50px; border:2px solid #fff; font-size: 18px; font-weight: 700; color: #fff; padding: 0 30px;}
+        .main-content .items .more:hover {transition: .3s; background: #000; border-color:#000;}
+
+        @media screen and (max-width:1024px) {
+            .header {height: 50px;}
+            
+            .main-wrap {display: block; height: auto; margin-top: 50px;}
+
+            .main-image {height: 400px; width: 100%;}
+            
+            .main-content .content {padding:20px; height: auto;}
+            .main-content .items .col {height: 400px;}
+            .main-content .items {width: 100%;}
+        }
+
+        @media screen and (max-width:767px) {
+            .main-image {height: 300px;}
+
+            .main-content .items {display: block;}
+            .main-content .items .col {height: auto;}
+            .main-content .items .col1 {width: 100%;}
+            .main-content .items .col2 {width: 100%;}
+            .main-content .items .item {height: 180px !important;}
+        } */
+
+        .header {display: flex; align-items: center; padding: 0 30px; height: 70px; background: #7d6a7e;}
+        .header .logo {font-size: 20px; font-weight: 700;}
+
+        .main-img {background-image: url(../image/bg1.jpg); height: 400px; background-position: 50% 50%; background-size: cover;}
+
+        .description {height: 300px; background: #fff; padding: 20px 40px;}
+        .description p:nth-child(1) {font-size: 20px; margin:30px 0; font-weight: 700; color: gray;}
+        .description p:nth-child(2) {font-size: 20px; margin:30px 0; font-weight: 700;}
+        .description p:nth-child(3) {font-size: 16px; margin:30px 0; font-weight: 700;}
+
+        .sub-img {height: 300px; background-size: cover; background-repeat:no-repeat;}
+        .sub-img1 {background-image: url(../image/bg2.jpg);}
+        .sub-img2 {text-align: center; align-content:center; background-image: url(../image/bg3.jpg);}
+        .sub-img2 a {color: #fff; border:2px solid #fff; padding: 10px 40px; display:inline-block;}
+        .sub-img3 {background-image: url(../image/bg4.jpg);}
+
+        @media screen and (min-width:767px) {
+            .sub-img {width: 50%;}
+            .sub-img1 {float:left; height: 500px;}
+            .sub-img2 {float:right; height: 250px;}
+            .sub-img3 {float:right; height: 250px;}
+        }
+
+         @media screen and (min-width:1024px) {
+            .main-img {width: 50%; float: left; height: 800px;}
+
+            .description {float:right; width:50%; height: 400px;}
+
+            .sub-img1 {width:25%; height: 400px;}
+            .sub-img2 {float:right; width:25%; height: 200px;}
+            .sub-img3 {float:right; width:25%; height: 200px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">IN'O</div>
+        <div class="main-img"></div>
+        <div class="description">
+            <p>Portfolio</p>
+            <p>Make Hardware Soft</p>
+            <p>내용이 들어갑니다. 내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이</p>
+        </div>
+        <div class="sub-img sub-img1"></div>
+        <div class="sub-img sub-img2">
+            <a href="#">view more</a>
+        </div>
+        <div class="sub-img sub-img3"></div>
+    </div>
+
+    <!-- <div class="header">
+        <div class="logo"><a href="#">IN'O</a></div>
+    </div>
+    <div class="main-wrap">
+        <div class="main-image"></div>
+        <div class="main-content">
+            <div class="content">
+                <p class="cate">Portfolio</p>
+                <h2>Make Hardware Soft</h2>
+                <p class="text">내용이 들어갑니다. 내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이 들어갑니다.내용이</p>
+            </div>
+            <div class="items">
+                <div class="col col1">
+                    <div class="item" style="background-image:url(../image/bg2.jpg);"></div>
+                </div>
+                <div class="col col2">
+                    <div class="item" style="background-image:url(../image/bg3.jpg);">
+                        <a href="#" class="more">VIEW MORE</a>
+                    </div>
+                    <div class="item" style="background-image:url(../image/bg4.jpg);"></div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+</body>
+</html>

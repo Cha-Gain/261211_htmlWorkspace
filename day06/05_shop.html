@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shop</title>
+    <link rel="stylesheet" href="/reset.css">
+    <style>
+        @font-face {
+            font-family:'Hippie';
+            src:url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610081905@hippie/hippie/hippie_히피체.woff2') format('woff2');
+            font-weight:400;
+            font-display:swap;
+        }
+
+        @font-face {
+            font-family:'EF_jejudoldam';
+            src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2210-EF@1.0/EF_jejudoldam.woff2') format('woff2');
+            font-weight:normal;
+            font-display:swap;
+        }
+
+        :root {
+            --header-height:80px;
+        }
+
+        body {padding-top:var(--header-height);}
+        
+        .header {background:#fff; position:fixed; left:0; top:0; z-index:99; width:100%; height:var(--header-height); display:flex; align-items:center; justify-content:space-between; padding:0 30px; font-family:'Hippie', sans-serif; box-shadow:0 0 5px rgba(0,0,0,.3);}
+        .header .logo a {display:inline-block; font-size:30px;}
+        .header .logo a:before {display:inline-block; vertical-align:middle; margin:-.2em 8px 0 0; content:''; width:30px; height:30px; background:url('/image/bear.png') no-repeat 50% 50% /contain;}
+
+        .gnb ul {display:flex; gap:0 20px;}
+        .gnb ul li a {position:relative; display:inline-block; font-size:18px; font-weight:500;}
+        .gnb ul li a:after {content:''; transition:.3s; position:absolute; left:0; bottom:-1px; width:0; height:2px; background:#222;}
+        .gnb ul li a:hover:after {width:100%;}
+
+        .main-visual {aspect-ratio:3/1;}
+        .main-visual img {display:block; width:100%; height:100%; object-fit:cover;}
+
+        .main-goods {background:linear-gradient(45deg, rgba(127, 255, 29, 0.3) 50%, rgba(255, 123, 16, 0.8) 80%); padding:80px 30px;}
+        .main-goods h2 {width:fit-content; margin:0 auto 40px; background:linear-gradient(#880042 0%, #ff6f00b3 100%); background-clip:text; -webkit-background-clip:text; color:transparent; font-family:'EF_jejudoldam', sans-serif; text-align:center; line-height:1.3em; font-size:34px;}
+        .main-goods .items-area {max-width:800px; margin:0 auto;}
+        .main-goods .items {text-align:center; display:flex; flex-wrap:wrap; justify-content:center; margin:-20px -10px;} 
+        .main-goods .item {width:33.333%; padding:20px 10px;}
+        .main-goods .item .img {position:relative; border-radius:16px; overflow:hidden; aspect-ratio:1;}
+        .main-goods .item:nth-child(1) .img {background:pink;}
+        .main-goods .item:nth-child(2) .img {background:#ff9d13;}
+        .main-goods .item:nth-child(3) .img {background:#44c7ff;}
+        .main-goods .item:nth-child(4) .img {background:#edff66;}
+        .main-goods .item:nth-child(5) .img {background:#ffda36;}
+        .main-goods .item .img:after {opacity:0; transition:.3s; content:''; position:absolute; left:0; top:0; right:0; bottom:0; background:rgba(0,0,0,.4);}
+        .main-goods .item .box {display:block;}
+        .main-goods .item .box:hover .img:after {opacity:1;}
+        .main-goods .item .img img {transition:.3s; display:block; width:100%; height:100%; object-fit:contain;}
+        .main-goods .item .box:hover .img img {transform:scale(1.1);}
+        .main-goods .item .img span {position:absolute; left:0; bottom:20px; width:100%; z-index:2; color:red; font-family:'Hippie'; font-size:20px; opacity:0; transform:translateY(20px); transition:.3s;}
+        .main-goods .item .box:hover span {transform:translateY(0); opacity:1;}
+        .main-goods .item .name {margin:16px 0 5px; font-size:24px; font-family:'Hippie', sans-serif; font-weight:500;}
+        .main-goods .item .price {font-size:20px; font-weight:700; font-family:'Hippie', sans-serif;}
+        .main-goods .item .price del {margin-top:8px; display:block; font-size:.8em; color:#ff7308;}
+
+        .footer {background:#fff280; padding:40px 0;}
+        .footer ul {display:flex; justify-content:center; gap:0 40px;}
+        .footer ul li a {transition:.3s; display:block; width:34px; height:34px;}
+        .footer ul li svg {width:100%; height:100%;}
+        .footer ul li:nth-child(1):hover a {color:#096fff;}
+        .footer ul li:nth-child(2):hover a {color:#ff0101;}
+        .footer ul li:nth-child(3):hover a {color:#4bfcff;}
+
+        @media screen and (max-width:767px) {
+            :root {
+                --header-height:60px;
+            }
+
+            .header {padding:0 14px;}
+            .header .logo a {font-size:16px;}
+            .header .logo a:before {width:18px; height:18px; margin-right:4px;}
+
+            .gnb ul {gap:0 12px;}
+            .gnb ul li a {font-size:14px;}
+
+            .main-visual {aspect-ratio:1;}
+
+            .main-goods h2 {font-size:18px;}
+            .main-goods .item {width:50%;}
+
+            .footer {padding:20px 0;}
+            .footer ul li a {width:30px; height:30px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo"><a href="#">💕SIMPLE SHOP</a></div>
+        <div class="gnb">
+            <ul>
+                <li><a href="#">Content</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Cart</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="main-visual"><img src="/image/mv.jpg" alt=""></div>
+    <div class="main-goods">
+        <h2>Our New Product</h2>
+        <div class="items-area">
+            <div class="items">
+                <div class="item">
+                    <a href="#" class="box">
+                        <div class="img">
+                            <img src="/image/goods1.png" alt="">
+                            <span>세일상품</span>
+                        </div>
+                        <p class="name">치이🐹</p>
+                        <p class="price">49,000<del>70,000</del></p>
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="#" class="box">
+                        <div class="img">
+                            <img src="/image/goods2.png" alt="">
+                            <span>세일상품</span>
+                        </div>
+                        <p class="name">우사기🐰</p>
+                        <p class="price">49,000<del>70,000</del></p>
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="#" class="box">
+                        <div class="img">
+                            <img src="/image/goods3.png" alt="">
+                            <span>세일상품</span>
+                        </div>
+                        <p class="name">모몽가🐿️</p>
+                        <p class="price">49,000<del>70,000</del></p>
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="#" class="box">
+                        <div class="img">
+                            <img src="/image/goods7.png" alt="">
+                            <span>세일상품</span>
+                        </div>
+                        <p class="name">치이이😘</p>
+                        <p class="price">49,000<del>70,000</del></p>
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="#" class="box">
+                        <div class="img">
+                            <img src="/image/goods5.png" alt="">
+                            <span>세일상품</span>
+                        </div>
+                        <p class="name">돼지토끼👼</p>
+                        <p class="price">49,000<del>70,000</del></p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <ul>
+            <li>
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                    </svg>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+                    </svg>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"viewBox="0 0 16 16">
+                    <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>

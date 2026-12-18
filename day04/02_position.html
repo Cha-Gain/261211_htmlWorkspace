@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+    <!-- 
+        position 속성 : 요소를 조금 더 유연하게 사용하기 위해 위치값을 부여하는 속성
+        - static : default, 별도로 지정안하면 
+        - fixed : 화면(screen) 특정영역에 위치 고정
+        - sticky : 스크롤에 반응하여 특정위치에 고정
+            부모 요소 조건이 있음
+            자기 자신의 부모에게만 반응(적용)
+            부모 요소의 높이가 있어야 하고, 부모 높이만큼 sticky가 잡힘
+            부모 요소에 overflow:hidden 있으면 적용 불가능
+        - relative : absolute의 기준이 되는 값에 부여 
+        - absolute : 절대 위치를 지정
+          기준이 되는 요소의 절대 위치를 지정
+          기준이 되는 요소는 relative 속성을 가지고 있는 가장 가까운 조상
+          만약 조상중 relative 속성이 없다면 body 기준
+    -->
+    <style>
+        .fixed {position: fixed; right:20px; bottom:20px;}
+        .fixed a {color:#fff; font-size: 18px; width: 50px; height: 50px; background: #000; border-radius:50%; display: flex; align-items: center; justify-content: center;}
+
+        nav {z-index: 10; background: aquamarine; margin:20px; padding: 10px; position: sticky; top:0;}
+        nav a {text-decoration: none; font-size: 20px; margin: 20px; color:#000;}
+
+        .outer {position: relative; width: 500px; height: 300px; background: antiquewhite;}
+        .inner {position: absolute; left:10px; top:10px; width: 50px; height: 50px; background: blueviolet; color: #fff;}
+    </style>
+</head>
+<body>
+    <h1 id="top">position 속성</h1>
+
+    <nav>
+        <a href="#">menu1</a>
+        <a href="#">menu2</a>
+        <a href="#">menu3</a>
+        <a href="#">menu4</a>
+    </nav>
+
+    <div class="outer">
+        <div class="inner">inner box</div>
+    </div>
+
+    <div class="fixed">
+        <a href="#top">TOP</a>
+    </div>
+
+    <ul>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+        <li>dummy Line</li>
+    </ul>
+</body>
+</html>

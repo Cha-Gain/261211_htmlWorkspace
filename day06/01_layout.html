@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout</title>
+    <!-- 
+        flex를 활용하여 div => float 적용을 쉽게 다루기 위한 레이아웃 전용 속성
+
+        브라우저 : 모니터, TV, 탭북, 핸드폰
+        반응형 웹
+        - 브라우저의 가로 사이즈에 따라 화면의 정보를 정확히 송출하기 위해 가로 사이즈 변경에 따른 레이아웃을 변경하는 방법
+
+    -->
+    <style>
+        body:after {content:''; display: block; clear: both;}
+        div {height: 100px; float: left;}
+        .w100 {width: 100%;}
+        .w50 {width: 50%;}
+        .w25 {width: 25%;}
+    </style>
+</head>
+<body>
+    <div class="w100" style="background:red;"></div>
+    <div class="w25" style="background:green;"></div>
+    <div class="w50" style="background:blue;"></div>
+    <div class="w25" style="background:orange;"></div>
+    <div class="w50" style="background:yellow;"></div>
+    <div class="w50" style="background:purple;"></div>
+    <div class="w100" style="background:gray;"></div>
+</body>
+</html>
